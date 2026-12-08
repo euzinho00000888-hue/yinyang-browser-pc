@@ -1,0 +1,1 @@
+{"id":"cookie-banners","name":"Sem banners de cookies","description":"Esconde avisos de cookies e tenta recusar os não essenciais automaticamente.","version":"1.0","author":"Yin&Yang","matches":["<all_urls>"],"run_at":"document_end","css":"content.css","js":"content.js","default_enabled":true}

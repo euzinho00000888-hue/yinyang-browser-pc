@@ -1,0 +1,27 @@
+[package]
+name = "yinyang-browser"
+version = "1.2.0"
+edition = "2021"
+description = "Yin&Yang Browser - port para PC em Rust (tao + wry)"
+
+[dependencies]
+tao = "0.30"
+wry = "0.47"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "5"
+url = "2"
+ureq = "2"
+open = "5"
+zip = { version = "0.6", default-features = false, features = ["deflate"] }
+rfd = "0.14"
+sha2 = "0.10"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.18"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 4
+strip = true

@@ -1,0 +1,1 @@
+{"id":"free-copy","name":"Copiar livre","description":"Libera seleção de texto, botão direito e cópia em sites que bloqueiam.","version":"1.0","author":"Yin&Yang","matches":["<all_urls>"],"run_at":"document_end","css":"content.css","js":"content.js","default_enabled":false}

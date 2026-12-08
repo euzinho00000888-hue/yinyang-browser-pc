@@ -1,0 +1,1 @@
+{"id":"yang-dark","name":"Yang · Escuro universal","description":"Escurece qualquer site claro (preserva imagens e vídeos). Ignora sites que já são escuros.","version":"1.0","author":"Yin&Yang","matches":["<all_urls>"],"run_at":"document_end","js":"content.js","default_enabled":false}

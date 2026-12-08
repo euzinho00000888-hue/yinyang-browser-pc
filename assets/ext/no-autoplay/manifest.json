@@ -1,0 +1,1 @@
+{"id":"no-autoplay","name":"Sem autoplay","description":"Pausa vídeos e áudios que começam sozinhos, antes de você tocar na página.","version":"1.0","author":"Yin&Yang","matches":["<all_urls>"],"run_at":"document_start","js":"content.js","default_enabled":false}

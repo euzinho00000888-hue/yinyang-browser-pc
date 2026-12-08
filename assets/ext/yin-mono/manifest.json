@@ -1,0 +1,1 @@
+{"id":"yin-mono","name":"Monocromo · Preto e branco","description":"Deixa todas as páginas em tons de cinza. Menos distração, mais foco.","version":"1.0","author":"Yin&Yang","matches":["<all_urls>"],"run_at":"document_start","css":"content.css","default_enabled":false}
